@@ -20,7 +20,7 @@
     "ccc=+ci=",
     "ucc=+ci="
   ],
-  "version": 2,
+  "version": 3,
   "noiseSelectors": [
     "#vote-form",
     ".vform",
@@ -49,19 +49,9 @@
     "method": "POST",
     "jsVariables": [
       "story_id",
-      "ucc",
-      "ci",
-      "ccc",
-      "tto"
+      "ucc"
     ],
-    "formDataTemplate": {
-      "fn": "showDetails",
-      "a[]": "{story_id}",
-      "ucc": "{ucc}",
-      "ci": "{ci}",
-      "ccc": "{ccc}",
-      "tto": "{tto}"
-    },
+    "jsonBodyTemplate": "{\"cmd\":\"showDetails\",\"data\":[{story_id}],\"ucc\":\"{ucc}\"}",
     "injectTargetSelector": "#s-details"
   }
 }
